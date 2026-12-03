@@ -1,0 +1,26 @@
+{
+  "start_balance": 4000000,
+  "operations": [],
+  "goals": [
+    {
+      "id": 1,
+      "title": "55000",
+      "target": 5500000,
+      "saved": 0
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "title": "хуй",
+      "amount": 1000000,
+      "paid_month": "2026-12"
+    },
+    {
+      "id": 2,
+      "title": "60000",
+      "amount": 6000000,
+      "paid_month": "2026-12"
+    }
+  ]
+}
