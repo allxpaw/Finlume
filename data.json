@@ -12,13 +12,13 @@
   "payments": [
     {
       "id": 1,
-      "title": "хуй",
+      "title": "подписка",
       "amount": 1000000,
       "paid_month": "2026-12"
     },
     {
       "id": 2,
-      "title": "60000",
+      "title": "еда",
       "amount": 6000000,
       "paid_month": "2026-12"
     }
